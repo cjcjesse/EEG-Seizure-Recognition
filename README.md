@@ -38,8 +38,6 @@ Each sample is Z-normalized. A 1D convolutional layer with tunable kernel size, 
 
 Exploratory analysis showed much larger amplitude swings in seizure segments (about -1500 to 1200) than in non-seizure segments (about -200 to 200).
 
-![Sampled EEG segments by class](assets/eeg_samples_by_class.png)
-
 Features per segment:
 
 - Minimum, maximum, range
@@ -57,8 +55,6 @@ Statistical descriptors receive a Yeo-Johnson transform and line length a natura
 2. Power spectral density converted to decibels
 3. Min-max normalization and expansion to 3 channels
 4. Resize to 224 × 224 and apply ImageNet normalization
-
-![Sample spectral pseudo-images](assets/spectral_images.png)
 
 An ImageNet-pretrained ResNet18 gets a new binary classification head and is fine-tuned in two stages:
 
